@@ -1,0 +1,2 @@
+# quizz
+a new game
